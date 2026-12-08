@@ -92,6 +92,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0160-intersection-of-two-linked-lists](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0560-subarray-sum-equals-k](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1202-smallest-string-with-swaps](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -209,6 +210,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 ## Bracket Sequences
 |  |
@@ -271,5 +273,6 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
