@@ -13,6 +13,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0303-range-sum-query-immutable](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0628-maximum-product-of-three-numbers](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0875-koko-eating-bananas](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1109-corporate-flight-bookings](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1109-corporate-flight-bookings) |
@@ -120,6 +121,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0007-reverse-integer) |
+| [0628-maximum-product-of-three-numbers](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2409-count-days-spent-together](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
@@ -248,6 +250,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
