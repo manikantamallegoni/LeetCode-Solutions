@@ -182,6 +182,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -209,6 +210,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0143-reorder-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0856-score-of-parentheses) |
@@ -221,6 +223,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
@@ -289,6 +292,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
