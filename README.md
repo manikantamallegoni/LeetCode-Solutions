@@ -22,6 +22,7 @@
 | [1254-number-of-closed-islands](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1310-xor-queries-of-a-subarray](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1310-xor-queries-of-a-subarray) |
+| [1572-matrix-diagonal-sum](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -298,6 +299,7 @@
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
+| [1572-matrix-diagonal-sum](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Two Pointers
 |  |
