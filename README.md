@@ -7,6 +7,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0054-spiral-matrix](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0152-maximum-product-subarray](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
@@ -123,6 +124,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0867-transpose-matrix) |
 | [2295-replace-elements-in-an-array](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -308,6 +310,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0867-transpose-matrix) |
 | [1254-number-of-closed-islands](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
