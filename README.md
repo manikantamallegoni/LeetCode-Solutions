@@ -137,6 +137,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -335,4 +336,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
