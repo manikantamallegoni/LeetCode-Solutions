@@ -100,6 +100,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1310-xor-queries-of-a-subarray) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -139,6 +140,7 @@
 | [0070-climbing-stairs](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2409-count-days-spent-together](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
@@ -188,6 +190,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -274,6 +277,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikantamallegoni/LeetCode-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
